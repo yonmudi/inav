@@ -37,9 +37,9 @@
 #define SPI1_MOSI_PIN   	    PA7
 
 // MPU6000
-#define USE_IMU_MPU6000
+//#define USE_IMU_MPU6000
 #define IMU_MPU6000_ALIGN       CW270_DEG
-#define MPU6000_CS_PIN          PA4
+#define MPU6000_CS_PIN          PC6
 #define MPU6000_SPI_BUS         BUS_SPI1
 
 // ICM42688P
@@ -126,9 +126,9 @@
 #define UART5_RX_PIN            PD2
 
 #ifndef MATEKF405SE_PINIO
-#define USE_UART6
-#define UART6_TX_PIN            PC6
-#define UART6_RX_PIN            PC7
+//#define USE_UART6
+//#define UART6_TX_PIN            PC6
+//#define UART6_RX_PIN            PC7
 #endif
 
 #define USE_SOFTSERIAL1               //Frsky SmartPort on TX2 pad
